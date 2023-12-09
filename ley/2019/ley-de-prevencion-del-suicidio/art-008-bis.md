@@ -5,6 +5,5 @@ II. Promover la capacitación del personal del sector educativo que lleve a cabo
 (REFORMADA, P.O. 8 DE DICIEMBRE DE 2023)
 III. Elaborar un protocolo con la aprobación de la Secretaría de Salud, para la atención oportuna a alumnos con conducta suicida.
 IV. Realizar campañas de orientación en el sector educativo, principalmente en zonas con alto índice de suicidios entre su población, que vayan dirigidos directamente a su comunidad educativa.
-(REFORMADA, P.O. 30 DE ENERO DE 2024)
-V. Impulsar la participación de madres y padres de familia o tutores, en acciones para prevenir el suicidio y proporcionar, en situaciones de crisis emocional, los primeros auxilios psicológicos respectivos.
+V. Impulsar la participación de madres y padres de familia o tutores, en acciones para prevenir el suicidio.
 VI. Las demás que se considere necesarias poner en marcha para el beneficio de toda la comunidad escolar.
