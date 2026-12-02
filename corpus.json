@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/coahuila/acts",
+ "path": "mexico/coahuila/acts",
+ "acts": 192,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Coahuila",
+ "code": "MX-COA",
+ "language": "es",
+ "coverage": "192 acts, 873 dated versions from 1918-02-22 to 2026-09-02",
+ "history": "in-force",
+ "history_from": "1918-02-22",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
